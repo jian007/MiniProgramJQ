@@ -1,6 +1,4 @@
-const FileOssUrl = "https://testms.jiqiao.tech/FileDown/DownFileOSSByType?guid="
-const ImgUrl = "https://ms.jiqiao.tech/FileDown/GetSharedImageQJZ?image_code="
-const Url = "https://testms.jiqiao.tech"
+
 //const Url="http://192.168.1.215:6102"
 const Url2 = "http://localhost:5702/api"
 
@@ -8,7 +6,7 @@ module.exports = {
     rootUrl: Url,
     FileOssUrl: FileOssUrl,
     ImgUrl: ImgUrl,
-    TokenUrl: Url + "/QHCommonToken/GetQHCommonTokenListV3JQ?appid=qhminiapiJQ&md5key=", //获取Access_token的地址
+    TokenUrl: Url + "/QHCommonToken/GetQHCommonTokenListV3JQ=", //获取Access_token的地址
     UserUrl: Url + "/MiniProgram/CheckWeChatCode", //验证用户是否存在记录
     RegisterUrl: Url + "/MiniProgram/Register", //注册手机号
     VerificationCodeUrl: Url + "/MiniProgram/VerificationCode", //获取验证码 
